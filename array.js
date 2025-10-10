@@ -91,7 +91,7 @@ arr.splice(1,2 , 99 ,100);
 console.log(arr);
 
 
- //নিচের কোডের আউটপুট কী হবে বলে মনে করো?
+//  //নিচের কোডের আউটপুট কী হবে বলে মনে করো?
 
 let a = [1, 2, 3, 4, 5];
 let b = a.slice(1, 4);
@@ -119,6 +119,9 @@ for(i = sentenceArray.length; i>0; i--){
    reversed.push(sentenceArray.pop());
 }
 
+for(i = 0 ; i < sentence.length ; i++){
+   const sentece  = sentenceArray[i];
+   reversed.unshift(sentece)
+}
+
 console.log(reversed);
-
-
